@@ -1,0 +1,1414 @@
+{
+  "title": "Digital Estate Recovery \u2014 Document Interest Keyword Taxonomy",
+  "version": "1.3",
+  "vital_targets": [
+    {
+      "key": "will_testament",
+      "description": "last will and testament",
+      "category": "estate_legal"
+    },
+    {
+      "key": "deed_title",
+      "description": "real estate deed or property title",
+      "category": "real_estate_property"
+    },
+    {
+      "key": "vehicle_title",
+      "description": "vehicle title or registration",
+      "category": "real_estate_property"
+    },
+    {
+      "key": "life_insurance",
+      "description": "life insurance policy",
+      "category": "insurance"
+    },
+    {
+      "key": "birth_certificate",
+      "description": "birth certificate",
+      "category": "identity_government"
+    },
+    {
+      "key": "death_certificate",
+      "description": "death certificate",
+      "category": "identity_government"
+    },
+    {
+      "key": "marriage_certificate",
+      "description": "marriage certificate",
+      "category": "identity_government"
+    },
+    {
+      "key": "passport_id",
+      "description": "passport or government identification card",
+      "category": "identity_government"
+    },
+    {
+      "key": "financial_statement",
+      "description": "bank or brokerage financial account statement",
+      "category": "banking_cash_debt"
+    },
+    {
+      "key": "tax_return",
+      "description": "income tax return",
+      "category": "tax_records"
+    },
+    {
+      "key": "military_record",
+      "description": "military service record or DD-214 discharge",
+      "category": "identity_government"
+    },
+    {
+      "key": "credentials",
+      "description": "list of passwords or online account credentials",
+      "category": "critical_credentials"
+    },
+    {
+      "key": "safe_deposit",
+      "description": "safe deposit box record or key",
+      "category": "banking_cash_debt"
+    },
+    {
+      "key": "trust_instrument",
+      "description": "trust agreement or declaration of trust",
+      "category": "estate_legal"
+    },
+    {
+      "key": "certificate_of_trust",
+      "description": "certificate or abstract of trust",
+      "category": "estate_legal"
+    },
+    {
+      "key": "letters_testamentary",
+      "description": "letters testamentary or letters of administration",
+      "category": "estate_legal"
+    },
+    {
+      "key": "beneficiary_designation",
+      "description": "beneficiary designation form for an account payable on death",
+      "category": "investments_retirement"
+    },
+    {
+      "key": "tod_pod_registration",
+      "description": "transfer-on-death or payable-on-death account registration",
+      "category": "real_estate_property"
+    },
+    {
+      "key": "business_operating_agreement",
+      "description": "business or LLC operating agreement or corporate bylaws",
+      "category": "employment_hr_business"
+    },
+    {
+      "key": "buy_sell_agreement",
+      "description": "business buy-sell or partnership agreement",
+      "category": "employment_hr_business"
+    },
+    {
+      "key": "estate_ein_confirmation",
+      "description": "estate or trust EIN confirmation letter from the IRS",
+      "category": "tax_records"
+    },
+    {
+      "key": "gift_tax_return",
+      "description": "federal gift or estate transfer tax return such as IRS Form 709 or 706",
+      "category": "tax_records"
+    },
+    {
+      "key": "foreign_asset_disclosure",
+      "description": "foreign bank account report (FBAR, FinCEN Form 114) or foreign asset disclosure",
+      "category": "tax_records"
+    },
+    {
+      "key": "k1_estate_related",
+      "description": "Schedule K-1 for an estate, trust, or partnership",
+      "category": "tax_records"
+    },
+    {
+      "key": "cost_basis_valuation",
+      "description": "cost-basis statement or date-of-death asset valuation",
+      "category": "investments_retirement"
+    },
+    {
+      "key": "letter_of_instruction",
+      "description": "letter of instruction to an executor or heirs",
+      "category": "estate_legal"
+    },
+    {
+      "key": "power_of_attorney",
+      "description": "power of attorney, health-care proxy, or advance directive",
+      "category": "estate_legal"
+    }
+  ],
+  "institution_lexicon": [
+    {
+      "name": "Vanguard",
+      "category": "investments_retirement",
+      "aliases": []
+    },
+    {
+      "name": "Fidelity",
+      "category": "investments_retirement",
+      "aliases": [
+        "fidelity investments"
+      ]
+    },
+    {
+      "name": "Charles Schwab",
+      "category": "investments_retirement",
+      "aliases": [
+        "schwab"
+      ]
+    },
+    {
+      "name": "T. Rowe Price",
+      "category": "investments_retirement",
+      "aliases": [
+        "t rowe price"
+      ]
+    },
+    {
+      "name": "TIAA",
+      "category": "investments_retirement",
+      "aliases": [
+        "tiaa cref"
+      ]
+    },
+    {
+      "name": "Merrill Lynch",
+      "category": "investments_retirement",
+      "aliases": [
+        "merrill"
+      ]
+    },
+    {
+      "name": "Edward Jones",
+      "category": "investments_retirement",
+      "aliases": []
+    },
+    {
+      "name": "Prudential",
+      "category": "insurance",
+      "aliases": []
+    },
+    {
+      "name": "MetLife",
+      "category": "insurance",
+      "aliases": []
+    },
+    {
+      "name": "Northwestern Mutual",
+      "category": "insurance",
+      "aliases": []
+    },
+    {
+      "name": "New York Life",
+      "category": "insurance",
+      "aliases": []
+    },
+    {
+      "name": "State Farm",
+      "category": "insurance",
+      "aliases": []
+    },
+    {
+      "name": "MassMutual",
+      "category": "insurance",
+      "aliases": [
+        "mass mutual"
+      ]
+    },
+    {
+      "name": "JPMorgan Chase",
+      "category": "banking_cash_debt",
+      "aliases": [
+        "chase",
+        "jp morgan",
+        "jpmorgan"
+      ]
+    },
+    {
+      "name": "Bank of America",
+      "category": "banking_cash_debt",
+      "aliases": [
+        "bofa"
+      ]
+    },
+    {
+      "name": "Wells Fargo",
+      "category": "banking_cash_debt",
+      "aliases": []
+    },
+    {
+      "name": "Citibank",
+      "category": "banking_cash_debt",
+      "aliases": [
+        "citi"
+      ]
+    },
+    {
+      "name": "US Bank",
+      "category": "banking_cash_debt",
+      "aliases": [
+        "u s bank"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "critical_credentials",
+      "priority": "CRITICAL",
+      "purpose": "Route separately with restricted access; do not place raw credential text in the general report.",
+      "keywords": [
+        "seed phrase",
+        "recovery phrase",
+        "mnemonic phrase",
+        "wallet backup",
+        "private key",
+        "keystore",
+        "wallet.dat",
+        "crypto wallet",
+        "hardware wallet",
+        "cold wallet",
+        "backup codes",
+        "recovery codes",
+        "master password",
+        "password vault",
+        "password manager",
+        "emergency access",
+        "authenticator backup",
+        "security key",
+        "API key",
+        "secret key"
+      ],
+      "filename_terms": [
+        "wallet",
+        "seed",
+        "recovery",
+        "mnemonic",
+        "private-key",
+        "keystore",
+        "backup-codes",
+        "passwords",
+        "credentials",
+        "vault",
+        "2fa",
+        "authenticator"
+      ],
+      "context_rules": [
+        "Treat a 12-, 18-, or 24-word BIP-39-style sequence as a critical credential candidate.",
+        "Require restricted human review before reporting or delivery.",
+        "Never include detected secrets verbatim in a family-facing summary."
+      ]
+    },
+    {
+      "id": "estate_legal",
+      "priority": "HIGH",
+      "purpose": "Find documents that establish authority, obligations, ownership, and estate instructions.",
+      "keywords": [
+        "last will",
+        "will and testament",
+        "codicil",
+        "trust",
+        "revocable trust",
+        "living trust",
+        "irrevocable trust",
+        "trustee",
+        "executor",
+        "personal representative",
+        "beneficiary",
+        "probate",
+        "estate administration",
+        "letters testamentary",
+        "letters of administration",
+        "power of attorney",
+        "durable power of attorney",
+        "health care proxy",
+        "advance directive",
+        "affidavit",
+        "court notice",
+        "court order",
+        "case number",
+        "settlement agreement",
+        "contract",
+        "lease agreement",
+        "deed",
+        "title",
+        "notary",
+        "attorney-client"
+      ],
+      "filename_terms": [
+        "will",
+        "trust",
+        "codicil",
+        "poa",
+        "power-of-attorney",
+        "advance-directive",
+        "executor",
+        "probate",
+        "estate",
+        "deed",
+        "title",
+        "contract",
+        "agreement",
+        "court"
+      ]
+    },
+    {
+      "id": "identity_government",
+      "priority": "HIGH",
+      "purpose": "Find identity records, government benefits, and official correspondence.",
+      "keywords": [
+        "social security",
+        "SSA",
+        "Medicare",
+        "Medicaid",
+        "Veterans Affairs",
+        "VA benefits",
+        "passport",
+        "driver license",
+        "driver's license",
+        "state ID",
+        "birth certificate",
+        "death certificate",
+        "marriage certificate",
+        "divorce decree",
+        "naturalization",
+        "citizenship",
+        "benefit statement",
+        "claim number",
+        "government notice",
+        "DMV",
+        "voter registration",
+        "selective service"
+      ],
+      "filename_terms": [
+        "passport",
+        "license",
+        "birth-certificate",
+        "death-certificate",
+        "marriage",
+        "divorce",
+        "ssa",
+        "social-security",
+        "medicare",
+        "medicaid",
+        "va",
+        "benefits"
+      ],
+      "context_rules": [
+        "Redact identity numbers in general summaries.",
+        "Flag documents containing Social Security numbers, passport numbers, or license numbers for restricted handling."
+      ]
+    },
+    {
+      "id": "banking_cash_debt",
+      "priority": "HIGH",
+      "purpose": "Locate bank accounts, debts, recurring obligations, and cash-flow records.",
+      "keywords": [
+        "bank statement",
+        "checking account",
+        "savings account",
+        "money market",
+        "certificate of deposit",
+        "CD maturity",
+        "routing number",
+        "account number",
+        "balance",
+        "statement ready",
+        "credit union",
+        "credit card",
+        "minimum payment",
+        "payment due",
+        "past due",
+        "autopay",
+        "automatic payment",
+        "direct debit",
+        "ACH",
+        "wire transfer",
+        "loan",
+        "personal loan",
+        "mortgage",
+        "HELOC",
+        "home equity",
+        "promissory note",
+        "lien",
+        "debt collection",
+        "collections notice",
+        "invoice",
+        "receipt",
+        "refund",
+        "chargeback",
+        "overdraft"
+      ],
+      "filename_terms": [
+        "statement",
+        "bank",
+        "checking",
+        "savings",
+        "credit-card",
+        "loan",
+        "mortgage",
+        "heloc",
+        "invoice",
+        "receipt",
+        "refund",
+        "balance",
+        "payment"
+      ]
+    },
+    {
+      "id": "tax_records",
+      "priority": "HIGH",
+      "purpose": "Find filing records, forms, receipts, and tax-sensitive obligations.",
+      "keywords": [
+        "tax return",
+        "income tax",
+        "IRS",
+        "Internal Revenue Service",
+        "Department of Revenue",
+        "W-2",
+        "W2",
+        "1099",
+        "1099-INT",
+        "1099-DIV",
+        "1099-R",
+        "1099-NEC",
+        "1099-MISC",
+        "1040",
+        "1040-SR",
+        "Schedule A",
+        "Schedule B",
+        "Schedule C",
+        "Schedule D",
+        "Schedule E",
+        "K-1",
+        "Form 5498",
+        "property tax",
+        "estimated tax",
+        "tax payment",
+        "tax refund",
+        "deduction",
+        "charitable contribution",
+        "donation receipt",
+        "tax deductible",
+        "capital gains",
+        "cost basis",
+        "extension",
+        "audit",
+        "notice of deficiency"
+      ],
+      "filename_terms": [
+        "tax",
+        "irs",
+        "1040",
+        "w2",
+        "w-2",
+        "1099",
+        "k-1",
+        "schedule-c",
+        "schedule-d",
+        "property-tax",
+        "donation",
+        "charitable",
+        "deduction"
+      ]
+    },
+    {
+      "id": "investments_retirement",
+      "priority": "HIGH",
+      "purpose": "Identify investments, retirement assets, advisors, and beneficiary-bearing accounts.",
+      "keywords": [
+        "brokerage",
+        "portfolio",
+        "investment account",
+        "financial advisor",
+        "wealth manager",
+        "IRA",
+        "traditional IRA",
+        "Roth IRA",
+        "SEP IRA",
+        "401(k)",
+        "401k",
+        "403(b)",
+        "403b",
+        "457 plan",
+        "pension",
+        "annuity",
+        "beneficiary designation",
+        "required minimum distribution",
+        "RMD",
+        "mutual fund",
+        "ETF",
+        "stock",
+        "bond",
+        "dividend",
+        "capital gain",
+        "cost basis",
+        "RSU",
+        "restricted stock",
+        "stock option",
+        "ESPP",
+        "vested",
+        "unvested",
+        "rollover",
+        "custodian",
+        "prospectus",
+        "quarterly statement"
+      ],
+      "filename_terms": [
+        "brokerage",
+        "portfolio",
+        "investment",
+        "ira",
+        "401k",
+        "403b",
+        "pension",
+        "annuity",
+        "beneficiary",
+        "dividend",
+        "stock",
+        "bond",
+        "rollover"
+      ]
+    },
+    {
+      "id": "insurance",
+      "priority": "HIGH",
+      "purpose": "Find policies, claims, coverage, and cancellation obligations.",
+      "keywords": [
+        "insurance policy",
+        "policy number",
+        "premium",
+        "coverage",
+        "beneficiary",
+        "claim",
+        "life insurance",
+        "term life",
+        "whole life",
+        "homeowners insurance",
+        "renters insurance",
+        "auto insurance",
+        "umbrella policy",
+        "disability insurance",
+        "long-term care insurance",
+        "health insurance",
+        "dental insurance",
+        "vision insurance",
+        "EOB",
+        "explanation of benefits",
+        "renewal notice",
+        "declarations page",
+        "deductible"
+      ],
+      "filename_terms": [
+        "insurance",
+        "policy",
+        "claim",
+        "premium",
+        "coverage",
+        "life",
+        "homeowners",
+        "auto",
+        "umbrella",
+        "disability",
+        "long-term-care",
+        "eob",
+        "declarations"
+      ]
+    },
+    {
+      "id": "real_estate_property",
+      "priority": "HIGH",
+      "purpose": "Find ownership records and obligations tied to homes, rentals, and property.",
+      "keywords": [
+        "deed",
+        "title",
+        "property tax",
+        "mortgage",
+        "escrow",
+        "home equity",
+        "HELOC",
+        "closing disclosure",
+        "closing statement",
+        "appraisal",
+        "HOA",
+        "homeowners association",
+        "condominium association",
+        "lease",
+        "rental agreement",
+        "tenant",
+        "landlord",
+        "rent",
+        "security deposit",
+        "property management",
+        "utility bill",
+        "electric bill",
+        "water bill",
+        "gas bill",
+        "sewer bill",
+        "internet service",
+        "repair estimate",
+        "maintenance"
+      ],
+      "filename_terms": [
+        "deed",
+        "title",
+        "mortgage",
+        "escrow",
+        "closing",
+        "appraisal",
+        "hoa",
+        "lease",
+        "rental",
+        "tenant",
+        "landlord",
+        "property-tax",
+        "utility"
+      ]
+    },
+    {
+      "id": "employment_hr_business",
+      "priority": "HIGH",
+      "purpose": "Surface employer obligations, compensation, business ownership, and self-employment records.",
+      "keywords": [
+        "employer",
+        "human resources",
+        "HR",
+        "payroll",
+        "pay stub",
+        "salary",
+        "bonus",
+        "benefits",
+        "severance",
+        "employment agreement",
+        "offer letter",
+        "COBRA",
+        "pension",
+        "stock option",
+        "equity compensation",
+        "restricted stock",
+        "timesheet",
+        "business license",
+        "EIN",
+        "employer identification number",
+        "LLC",
+        "corporation",
+        "articles of incorporation",
+        "operating agreement",
+        "partnership agreement",
+        "shareholder",
+        "client",
+        "customer",
+        "vendor",
+        "accounts receivable",
+        "accounts payable",
+        "invoice",
+        "purchase order",
+        "QuickBooks",
+        "Stripe",
+        "Square",
+        "PayPal business"
+      ],
+      "filename_terms": [
+        "employment",
+        "offer-letter",
+        "paystub",
+        "payroll",
+        "severance",
+        "cobra",
+        "benefits",
+        "ein",
+        "llc",
+        "incorporation",
+        "operating-agreement",
+        "partnership",
+        "invoice",
+        "quickbooks",
+        "accounts-receivable",
+        "accounts-payable"
+      ]
+    },
+    {
+      "id": "medical_health",
+      "priority": "HIGH",
+      "purpose": "Find health records, bills, instructions, and care-related obligations.",
+      "keywords": [
+        "diagnosis",
+        "prescription",
+        "medication",
+        "pharmacy",
+        "physician",
+        "doctor",
+        "hospital",
+        "clinic",
+        "patient portal",
+        "medical record",
+        "lab result",
+        "test result",
+        "radiology",
+        "pathology",
+        "treatment plan",
+        "appointment",
+        "medical bill",
+        "EOB",
+        "explanation of benefits",
+        "advance directive",
+        "POLST",
+        "DNR",
+        "do not resuscitate",
+        "hospice",
+        "caregiver",
+        "home health",
+        "disability",
+        "long-term care"
+      ],
+      "filename_terms": [
+        "medical",
+        "health",
+        "patient",
+        "lab",
+        "test-results",
+        "prescription",
+        "medication",
+        "hospital",
+        "clinic",
+        "eob",
+        "advance-directive",
+        "polst",
+        "dnr",
+        "hospice"
+      ],
+      "context_rules": [
+        "Treat health information as restricted by default in family-facing outputs."
+      ]
+    },
+    {
+      "id": "subscriptions_billing_utilities",
+      "priority": "MEDIUM",
+      "purpose": "Find recurring charges, memberships, and services that may need cancellation.",
+      "keywords": [
+        "subscription",
+        "membership",
+        "auto-renew",
+        "automatic renewal",
+        "renewal notice",
+        "monthly charge",
+        "annual charge",
+        "recurring charge",
+        "billing statement",
+        "invoice",
+        "payment method",
+        "cancel subscription",
+        "membership dues",
+        "storage plan",
+        "mobile plan",
+        "wireless plan",
+        "internet service",
+        "streaming service",
+        "domain renewal",
+        "web hosting",
+        "software license",
+        "SaaS",
+        "utility bill"
+      ],
+      "filename_terms": [
+        "subscription",
+        "membership",
+        "renewal",
+        "billing",
+        "invoice",
+        "utility",
+        "mobile",
+        "internet",
+        "hosting",
+        "domain",
+        "license"
+      ]
+    },
+    {
+      "id": "travel_reservations",
+      "priority": "MEDIUM",
+      "purpose": "Find refundable bookings and pending travel obligations.",
+      "keywords": [
+        "itinerary",
+        "reservation",
+        "booking confirmation",
+        "confirmation number",
+        "flight",
+        "airline",
+        "hotel",
+        "lodging",
+        "cruise",
+        "rental car",
+        "car rental",
+        "vacation rental",
+        "Airbnb",
+        "Vrbo",
+        "train ticket",
+        "event ticket",
+        "refundable",
+        "cancellation policy",
+        "travel insurance",
+        "boarding pass"
+      ],
+      "filename_terms": [
+        "itinerary",
+        "reservation",
+        "booking",
+        "flight",
+        "hotel",
+        "cruise",
+        "rental-car",
+        "airbnb",
+        "vrbo",
+        "ticket",
+        "boarding-pass"
+      ]
+    },
+    {
+      "id": "digital_account_inventory",
+      "priority": "MEDIUM",
+      "purpose": "Build an inventory of online services even when the individual message body is discarded.",
+      "keywords": [
+        "welcome to",
+        "verify your email",
+        "confirm your email",
+        "account created",
+        "registration confirmation",
+        "password reset",
+        "reset your password",
+        "security alert",
+        "new login",
+        "sign-in attempt",
+        "statement is ready",
+        "payment received",
+        "subscription renewed",
+        "membership renewed",
+        "your account",
+        "profile update"
+      ],
+      "filename_terms": [],
+      "context_rules": [
+        "Aggregate sender domains and service names rather than preserving routine notification bodies.",
+        "Elevate financial, crypto, cloud-storage, domain-hosting, and payment-platform services.",
+        "Treat social-platform notifications as account-existence metadata unless another rule elevates them."
+      ],
+      "example_services": [
+        "Google",
+        "Apple",
+        "Microsoft",
+        "Dropbox",
+        "Box",
+        "Adobe",
+        "Amazon",
+        "PayPal",
+        "Venmo",
+        "Cash App",
+        "Stripe",
+        "Square",
+        "Coinbase",
+        "Kraken",
+        "Facebook",
+        "Instagram",
+        "LinkedIn",
+        "X/Twitter",
+        "Bluesky",
+        "TikTok",
+        "GitHub",
+        "Steam",
+        "PlayStation",
+        "Xbox",
+        "Nintendo",
+        "Netflix",
+        "Spotify",
+        "GoDaddy",
+        "Namecheap",
+        "Cloudflare",
+        "Squarespace",
+        "WordPress"
+      ]
+    },
+    {
+      "id": "personal_correspondence_sentimental",
+      "priority": "MEDIUM",
+      "purpose": "Surface records with personal, historical, or memorial value.",
+      "keywords": [
+        "letter",
+        "dear mom",
+        "dear dad",
+        "dear family",
+        "love you",
+        "miss you",
+        "thinking of you",
+        "thank you",
+        "condolence",
+        "sympathy",
+        "memorial",
+        "obituary",
+        "funeral",
+        "celebration of life",
+        "eulogy",
+        "journal",
+        "diary",
+        "memoir",
+        "family history",
+        "genealogy",
+        "ancestry",
+        "recipe",
+        "family recipe",
+        "birthday",
+        "anniversary",
+        "wedding",
+        "graduation",
+        "school",
+        "reunion",
+        "voicemail transcription",
+        "voice message",
+        "transcript"
+      ],
+      "filename_terms": [
+        "letter",
+        "journal",
+        "diary",
+        "memoir",
+        "family-history",
+        "genealogy",
+        "ancestry",
+        "recipe",
+        "obituary",
+        "eulogy",
+        "memorial",
+        "wedding",
+        "graduation",
+        "voicemail"
+      ],
+      "context_rules": [
+        "Relationship names and frequent personal correspondents are stronger signals than generic sentimental words.",
+        "Handwritten or mixed-layout OCR results should be elevated for review."
+      ]
+    },
+    {
+      "id": "community_charitable",
+      "priority": "MEDIUM",
+      "purpose": "Identify communities to notify and charitable records with tax or memorial significance.",
+      "keywords": [
+        "donation",
+        "charitable contribution",
+        "tax deductible",
+        "receipt",
+        "church",
+        "synagogue",
+        "mosque",
+        "temple",
+        "congregation",
+        "parish",
+        "volunteer",
+        "nonprofit",
+        "foundation",
+        "membership",
+        "board meeting",
+        "alumni",
+        "club",
+        "neighborhood association",
+        "community organization"
+      ],
+      "filename_terms": [
+        "donation",
+        "charitable",
+        "receipt",
+        "church",
+        "congregation",
+        "volunteer",
+        "nonprofit",
+        "foundation",
+        "membership",
+        "alumni",
+        "club"
+      ]
+    },
+    {
+      "id": "sensitive_review_relationship_conflict",
+      "priority": "RESTRICTED_REVIEW",
+      "purpose": "Route potentially sensitive relationship material to controlled review; do not automatically expose it.",
+      "keywords": [
+        "affair",
+        "infidelity",
+        "cheating",
+        "separation",
+        "divorce",
+        "estranged",
+        "estrangement",
+        "no contact",
+        "restraining order",
+        "protective order",
+        "custody",
+        "threat",
+        "harassment",
+        "abuse",
+        "assault",
+        "stalking",
+        "hostile",
+        "angry",
+        "intimate",
+        "private",
+        "confidential"
+      ],
+      "filename_terms": [
+        "private",
+        "confidential",
+        "divorce",
+        "custody",
+        "restraining-order",
+        "protective-order",
+        "separation"
+      ],
+      "context_rules": [
+        "Use keywords only as routing signals. Require contextual classification and human review before delivery."
+      ]
+    },
+    {
+      "id": "sensitive_review_mental_health_self_harm",
+      "priority": "RESTRICTED_REVIEW",
+      "purpose": "Route distress-related content to mandatory human review before delivery.",
+      "keywords": [
+        "suicidal",
+        "suicide",
+        "self-harm",
+        "hurt myself",
+        "kill myself",
+        "end my life",
+        "depression",
+        "bipolar",
+        "mania",
+        "psychosis",
+        "schizophrenia",
+        "panic attack",
+        "anxiety disorder",
+        "therapist",
+        "psychiatrist",
+        "mental health",
+        "crisis line",
+        "hospitalization",
+        "inpatient",
+        "outpatient",
+        "rehab"
+      ],
+      "filename_terms": [
+        "therapy",
+        "therapist",
+        "psychiatry",
+        "mental-health",
+        "crisis",
+        "rehab"
+      ],
+      "context_rules": [
+        "Use contextual review to reduce false positives.",
+        "Any self-harm-related hit should be routed to mandatory human review, not automatically summarized."
+      ]
+    },
+    {
+      "id": "sensitive_review_substance_legal_financial_misconduct",
+      "priority": "RESTRICTED_REVIEW",
+      "purpose": "Route legal-jeopardy, substance-use, and misconduct indicators to controlled review.",
+      "keywords": [
+        "addiction",
+        "substance abuse",
+        "rehab",
+        "relapse",
+        "overdose",
+        "detox",
+        "DUI",
+        "DWI",
+        "arrest",
+        "criminal charge",
+        "indictment",
+        "subpoena",
+        "lawsuit",
+        "fraud",
+        "embezzlement",
+        "tax evasion",
+        "money laundering",
+        "unreported income",
+        "offshore account",
+        "secret account",
+        "gambling debt",
+        "bankruptcy",
+        "default",
+        "repossession",
+        "collections",
+        "wire fraud",
+        "identity theft"
+      ],
+      "filename_terms": [
+        "rehab",
+        "detox",
+        "dui",
+        "arrest",
+        "criminal",
+        "subpoena",
+        "lawsuit",
+        "fraud",
+        "bankruptcy",
+        "collections",
+        "default"
+      ],
+      "context_rules": [
+        "Use keywords only as routing signals. Require contextual classification and human review."
+      ]
+    }
+  ],
+  "noise_rules": {
+    "discard_or_downrank_terms": [
+      "unsubscribe",
+      "manage preferences",
+      "view in browser",
+      "daily digest",
+      "weekly digest",
+      "weekly summary",
+      "here's what you missed",
+      "sale ends",
+      "limited time offer",
+      "promo code",
+      "coupon",
+      "shipping update",
+      "tracking number",
+      "out for delivery",
+      "delivered",
+      "survey",
+      "rate your purchase",
+      "review your purchase",
+      "one-time passcode",
+      "one time passcode",
+      "OTP",
+      "verification code",
+      "calendar invitation",
+      "accepted invitation",
+      "declined invitation",
+      "cron",
+      "monitoring alert",
+      "server alert",
+      "mailer-daemon"
+    ],
+    "header_signals": [
+      "List-Unsubscribe",
+      "Precedence: bulk",
+      "Precedence: list",
+      "Auto-Submitted: auto-generated",
+      "noreply@",
+      "no-reply@",
+      "notifications@",
+      "mailer-daemon@"
+    ],
+    "exceptions": [
+      "Do not discard a message solely because it is automated if it signals a financial account, crypto account, cloud-storage account, domain registration, subscription, insurance policy, tax form, or government benefit.",
+      "If an email marked for discard has a PDF, DOC, DOCX, XLS, XLSX, CSV, or image attachment, process the attachment independently.",
+      "Keep bank 'statement ready' notices as account-existence evidence even if the body is trivial.",
+      "Keep charitable receipts even when they resemble bulk acknowledgements.",
+      "Downrank shipping notices unless they indicate a high-value purchase, refund, dispute, or undelivered item."
+    ]
+  },
+  "pairing_rules": [
+    {
+      "terms": [
+        "beneficiary",
+        "designation"
+      ],
+      "boost": 25,
+      "reason": "Likely account or policy disposition record"
+    },
+    {
+      "terms": [
+        "policy",
+        "number"
+      ],
+      "boost": 20,
+      "reason": "Insurance record"
+    },
+    {
+      "terms": [
+        "account",
+        "number"
+      ],
+      "boost": 20,
+      "reason": "Financial or service account record"
+    },
+    {
+      "terms": [
+        "statement",
+        "ready"
+      ],
+      "boost": 10,
+      "reason": "Account inventory evidence"
+    },
+    {
+      "terms": [
+        "payment",
+        "due"
+      ],
+      "boost": 15,
+      "reason": "Time-sensitive obligation"
+    },
+    {
+      "terms": [
+        "past",
+        "due"
+      ],
+      "boost": 20,
+      "reason": "Potential urgent obligation"
+    },
+    {
+      "terms": [
+        "auto",
+        "renew"
+      ],
+      "boost": 12,
+      "reason": "Cancellation candidate"
+    },
+    {
+      "terms": [
+        "power",
+        "attorney"
+      ],
+      "boost": 30,
+      "reason": "Authority document"
+    },
+    {
+      "terms": [
+        "letters",
+        "testamentary"
+      ],
+      "boost": 35,
+      "reason": "Estate authority document"
+    },
+    {
+      "terms": [
+        "seed",
+        "phrase"
+      ],
+      "boost": 100,
+      "reason": "Critical credential"
+    },
+    {
+      "terms": [
+        "private",
+        "key"
+      ],
+      "boost": 100,
+      "reason": "Critical credential"
+    },
+    {
+      "terms": [
+        "recovery",
+        "codes"
+      ],
+      "boost": 80,
+      "reason": "Restricted credential"
+    },
+    {
+      "terms": [
+        "advance",
+        "directive"
+      ],
+      "boost": 30,
+      "reason": "Medical/legal instruction"
+    },
+    {
+      "terms": [
+        "closing",
+        "disclosure"
+      ],
+      "boost": 25,
+      "reason": "Real-estate ownership record"
+    },
+    {
+      "terms": [
+        "tax",
+        "return"
+      ],
+      "boost": 25,
+      "reason": "Tax record"
+    },
+    {
+      "terms": [
+        "charitable",
+        "contribution"
+      ],
+      "boost": 15,
+      "reason": "Tax record"
+    },
+    {
+      "terms": [
+        "password",
+        "reset"
+      ],
+      "boost": 5,
+      "reason": "Account inventory evidence"
+    },
+    {
+      "terms": [
+        "new",
+        "login"
+      ],
+      "boost": 5,
+      "reason": "Account inventory evidence"
+    }
+  ],
+  "filename_regexes": [
+    {
+      "pattern": "(?i)\\b(will|trust|codicil|probate|executor|estate|poa|power[-_ ]?of[-_ ]?attorney)\\b",
+      "category": "estate_legal"
+    },
+    {
+      "pattern": "(?i)\\b(1040|w[-_ ]?2|1099(?:[-_ ]?(?:int|div|r|nec|misc))?|k[-_ ]?1|tax[-_ ]?return)\\b",
+      "category": "tax_records"
+    },
+    {
+      "pattern": "(?i)\\b(statement|invoice|receipt|balance|mortgage|loan|policy|claim|beneficiary)\\b",
+      "category": "financial_or_insurance"
+    },
+    {
+      "pattern": "(?i)\\b(wallet|seed|mnemonic|private[-_ ]?key|backup[-_ ]?codes?|passwords?|credentials?)\\b",
+      "category": "critical_credentials"
+    },
+    {
+      "pattern": "(?i)\\b(deed|title|closing|escrow|appraisal|hoa|lease|rental)\\b",
+      "category": "real_estate_property"
+    },
+    {
+      "pattern": "(?i)\\b(medical|health|patient|lab|prescription|eob|advance[-_ ]?directive|polst|dnr)\\b",
+      "category": "medical_health"
+    },
+    {
+      "pattern": "(?i)\\b(journal|diary|memoir|letter|family[-_ ]?history|genealogy|ancestry|obituary|eulogy|voicemail)\\b",
+      "category": "personal_correspondence_sentimental"
+    }
+  ],
+  "implementation": {
+    "recommended_scoring": {
+      "critical_keyword_hit": 100,
+      "high_priority_keyword_hit": 25,
+      "medium_priority_keyword_hit": 10,
+      "restricted_review_keyword_hit": 20,
+      "filename_hit": 15,
+      "pairing_rule_hit": "Use pairing_rules boost",
+      "document_attachment_override": 20,
+      "noise_header_or_bulk_term": -25,
+      "manual_review_threshold": 45,
+      "highlight_threshold": 50
+    },
+    "processing_order": [
+      "Extract filenames, paths, MIME types, sender domains, email headers, and attachment names.",
+      "Apply critical credential patterns before any discard logic.",
+      "Apply filename regexes and high-priority keyword scanning to OCR text and email bodies.",
+      "Apply email header and noise rules; aggregate routine platform domains into a digital account inventory.",
+      "Process document attachments independently even when the parent email is discarded.",
+      "Route restricted-review categories to contextual LLM classification and human review.",
+      "Use the LLM for borderline cases, narrative synthesis, and significance ranking rather than as the first filter for every file."
+    ],
+    "notes": [
+      "Names of family members, advisors, attorneys, physicians, employers, and known institutions should be inserted per case as custom terms.",
+      "OCR normalization should collapse punctuation variants, normalize Unicode dashes, and search both exact phrases and token stems.",
+      "Maintain a reason code for every hit so reviewers can see why a file was elevated.",
+      "Do not expose raw credentials, identity numbers, or sensitive-review excerpts in the general family-facing report."
+    ]
+  }
+}

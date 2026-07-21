@@ -1,0 +1,33 @@
+{
+  "sources": [
+    {
+      "name": "IRS Forms and Instructions",
+      "domain": "irs.gov",
+      "catalog_url": "https://www.irs.gov/forms-instructions",
+      "targets": ["tax_return", "estate_ein_confirmation", "gift_tax_return", "k1_estate_related"],
+      "keywords": {
+        "tax_return": ["1040", "tax return"],
+        "estate_ein_confirmation": ["ss-4", "employer identification"],
+        "gift_tax_return": ["706", "709", "gift tax"],
+        "k1_estate_related": ["k-1", "k1"]
+      }
+    },
+    {
+      "name": "VA Forms",
+      "domain": "va.gov",
+      "catalog_url": "https://www.va.gov/find-forms/",
+      "targets": ["military_record", "life_insurance"],
+      "keywords": {
+        "military_record": ["sf180", "dd214", "military record"],
+        "life_insurance": ["insurance"]
+      }
+    },
+    {
+      "name": "FinCEN FBAR",
+      "domain": "fincen.gov",
+      "catalog_url": "https://www.fincen.gov/report-fbar",
+      "targets": ["foreign_asset_disclosure"],
+      "keywords": {"foreign_asset_disclosure": ["fbar", "114"]}
+    }
+  ]
+}
